@@ -1,46 +1,37 @@
 # 📎 Evidencias
 
-Las evidencias demuestran la ejecución de las actividades y respaldan el seguimiento del proyecto.
+Las evidencias demuestran la realización de las actividades y respaldan el cierre de cada unidad de trabajo.
 
-## 📂 Evidencias recomendadas
+## Tipos de evidencia
 
-- Capturas de las reuniones.
-- Actas y acuerdos.
-- Capturas del tablero y backlog de Jira.
-- Historias, épicas y subtareas registradas.
-- Documentos elaborados y controles de versiones.
+- Capturas de Jira.
+- Registros de reuniones y tutorías.
+- Actas de planificación y cierre.
+- Versiones de documentos.
 - Diagramas y modelos.
-- Revisiones, observaciones y correcciones.
-- Resultados de pruebas.
-- Evidencia de aprobación o aceptación.
+- Wireframes y flujos de navegación.
+- Presentaciones del proyecto.
+- Registros de revisión y validación.
 
-## 🗄️ Organización sugerida
+## Organización recomendada
 
 ```text
 04 Evidencias/
 ├── Sprint 1/
-│   ├── 01 Reuniones/
-│   ├── 02 Jira/
-│   ├── 03 Documentos/
-│   ├── 04 Diagramas/
-│   ├── 05 Revisiones/
-│   └── 06 Cierre/
+│   ├── Reuniones/
+│   ├── Jira/
+│   └── Entregables/
 ├── Sprint 2/
-├── Sprint 3/
-└── Sprint 4/
+│   ├── Reuniones/
+│   ├── Jira/
+│   ├── Modelos/
+│   └── Wireframes/
+└── Sprint 3/
 ```
 
-## 🏷️ Convención de nombres
+## Reglas
 
-```text
-S01_ACT-XX_TipoEvidencia_Fecha.ext
-```
-
-Ejemplo:
-
-```text
-S01_ACT-01_CapturaSprintPlanning_2026-08-15.png
-```
-
-Cada evidencia debe identificar el Sprint, la actividad relacionada, la fecha y una breve explicación de lo demostrado.
-
+- Utilizar nombres descriptivos.
+- Relacionar la evidencia con una actividad o historia.
+- Evitar duplicados y archivos sin contexto.
+- Conservar la fecha y el responsable cuando sea posible.
