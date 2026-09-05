@@ -1,44 +1,36 @@
 # 📌 Descripción del proyecto
 
-## 🌍 Situación identificada
+## Problema identificado
 
-Los adultos mayores pueden requerir ayuda para realizar compras, adquirir medicamentos, asistir a citas, efectuar trámites o trasladarse a lugares cercanos. La coordinación mediante llamadas, mensajería o contactos informales dificulta el seguimiento, la seguridad y la trazabilidad de estas acciones.
+La atención comunitaria dirigida a adultos mayores suele coordinarse mediante llamadas, mensajes o contactos informales. Esto dificulta conocer quién solicitó la ayuda, quién asumió la atención, cuál es el estado del caso y qué resultado se obtuvo.
 
-## 💡 Solución propuesta
+## Propuesta de solución
 
-Barrio Solidario plantea una plataforma web responsiva que permitirá:
+Barrio Solidario propone una plataforma centralizada para registrar solicitudes, organizar participantes, coordinar la atención y mantener trazabilidad de cada actividad.
 
-1. Registrar y validar participantes.
-2. Crear solicitudes de ayuda.
-3. Consultar oportunidades compatibles.
-4. Gestionar postulaciones y asignaciones.
-5. Coordinar y registrar jornadas.
-6. Enviar notificaciones.
-7. Registrar evaluaciones e incidencias.
-8. Generar reportes y conservar auditoría.
+## Propuesta de valor
 
-## 👤 Actores principales
+> Conectar necesidades reales con personas e instituciones dispuestas a colaborar mediante un proceso organizado, seguro, accesible y verificable.
+
+## Actores de la plataforma
 
 | Actor | Participación |
 |---|---|
-| Visitante | Consulta información pública y medios de contacto. |
-| Adulto mayor | Registra y consulta solicitudes de ayuda. |
-| Familiar o cuidador | Gestiona solicitudes en representación autorizada. |
-| Voluntario | Consulta solicitudes, se postula y registra atenciones. |
-| Moderador y seguridad | Valida participantes y gestiona incidencias. |
-| Administrador y auditor | Administra la plataforma y revisa la trazabilidad. |
-| Organizaciones sociales y GAD | Consulta información consolidada e indicadores. |
+| Adulto mayor | Registra solicitudes y consulta su estado. |
+| Cuidador o familiar | Gestiona solicitudes en representación del adulto mayor. |
+| Voluntario | Consulta solicitudes y se postula para brindar ayuda. |
+| Coordinación | Revisa casos, valida postulaciones y organiza atenciones. |
+| Institución aliada | Canaliza o apoya solicitudes según su capacidad. |
+| Moderación y administración | Gestiona usuarios, catálogos, incidencias, seguridad y auditoría. |
 
-## 🔐 Principios del producto
+## Interesados principales
 
-- Acceso controlado por roles.
-- Protección de datos personales.
-- Accesibilidad y facilidad de uso.
-- Seguridad y trazabilidad.
-- Comunicación dentro del contexto de la solicitud.
-- Validación y evidencia de las operaciones relevantes.
+- Adultos mayores y cuidadores.
+- Voluntarios y organizaciones comunitarias.
+- Instituciones públicas, fundaciones y organizaciones sociales.
+- Equipo del proyecto.
+- Docente y patrocinadora académica.
 
-## 🚧 Límites
+## Estado de la propuesta
 
-Barrio Solidario no reemplaza servicios médicos, familiares o de emergencia. Tampoco controla el comportamiento de los participantes fuera de la plataforma ni garantiza la disponibilidad permanente de servicios externos.
-
+La solución completa ha sido analizada y diseñada. Para la construcción académica se definió un MVP reducido, mientras que las funcionalidades restantes se mantienen como alcance de una segunda versión.
