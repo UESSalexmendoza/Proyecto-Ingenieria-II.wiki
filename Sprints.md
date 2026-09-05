@@ -1,40 +1,39 @@
-# 🏃 Sprints
+# 🏃 Gestión de Sprints
 
-## Plan general
+## Resumen
 
-| Sprint | Objetivo | Resultado esperado |
+| Sprint | Objetivo | Estado |
 |---|---|---|
-| Sprint 1 | Organizar el proyecto, levantar requisitos y establecer los artefactos iniciales. | Proyecto configurado, requisitos, backlog y documentación inicial. |
-| Sprint 2 | Construir la base técnica, registro, acceso y perfiles. | Arquitectura inicial y funciones de identidad implementadas. |
-| Sprint 3 | Implementar solicitudes, postulaciones, asignaciones y coordinación. | Flujo principal de atención operativo. |
-| Sprint 4 | Incorporar incidencias, evaluaciones, reportes y validación integral. | Producto integrado, probado y preparado para demostración. |
+| Sprint 1 | Organizar el proyecto, identificar actores, levantar requisitos y crear el backlog inicial. | Completado |
+| Sprint 2 | Consolidar la documentación, unidades de trabajo, modelo de clases, wireframes y alcance del MVP. | Completado |
+| Sprint 3 | Construir y validar las funcionalidades priorizadas del MVP. | Siguiente etapa |
+| Sprint 4 | Integrar, probar, presentar y cerrar el proyecto. | Pendiente |
 
-## 🎯 Sprint 1
+## Sprint 1
 
-**Periodo:** 15/08/2026 al 29/08/2026.
+Resultados principales:
 
-### Meta
+- Equipo y roles definidos.
+- Actores e interesados identificados.
+- Requisitos funcionales y no funcionales levantados.
+- Historias de usuario y Product Backlog inicial creados.
+- Jira configurado.
+- Documento de Visión iniciado.
 
-Organizar y establecer las bases funcionales, documentales y de gestión de Barrio Solidario mediante la identificación de interesados, actores y requisitos; la construcción del Product Backlog; la configuración de Jira; y la elaboración de los artefactos iniciales.
+## Sprint 2
 
-### Resultados principales
+Periodo: **30 de agosto al 5 de septiembre de 2026**.
 
-- Equipo y roles formalizados.
-- Interesados y actores identificados.
-- Requisitos iniciales documentados.
-- Historias organizadas en nueve épicas.
-- Jira y tablero configurados.
-- Documentos iniciales elaborados.
-- Evidencias y revisión de calidad en proceso.
+Resultados principales:
 
-## 🔚 Cierre
+- Documentación funcional y técnica consolidada.
+- Historias y unidades de trabajo refinadas.
+- Diseño no gráfico y modelo de clases completados.
+- Wireframes y flujo de navegación documentados.
+- Lineamientos visuales y de accesibilidad definidos.
+- Trazabilidad entre artefactos establecida.
+- Alcance del MVP y exclusiones definidos.
 
-Al finalizar cada Sprint se registrarán:
+## Cierre del Sprint 2
 
-- Cumplimiento de la meta.
-- Elementos terminados y pendientes.
-- Evidencias y resultados presentados.
-- Observaciones del Product Owner.
-- Lecciones aprendidas.
-- Acciones de mejora de la retrospectiva.
-
+El objetivo se considera cumplido. Los entregables documentales y de diseño constituyen la base para iniciar la construcción en el Sprint 3. Los wireframes representan funcionalidades diseñadas, no implementadas.
