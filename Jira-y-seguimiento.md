@@ -1,38 +1,26 @@
-# 📊 Jira y seguimiento
+# 🗂️ Jira y seguimiento
 
-Jira es la fuente operativa para administrar épicas, historias, actividades, subtareas, responsables, fechas, estados y evidencias.
+Jira constituye la fuente operativa para administrar el trabajo del equipo.
 
-## 🧾 Información mínima de una tarjeta
+## Elementos registrados
 
-- Código y resumen.
-- Descripción.
-- Épica o actividad relacionada.
-- Responsable.
-- Prioridad.
-- Criterios de aceptación.
+- Épicas e historias de usuario.
+- Actividades y unidades de trabajo.
+- Responsables y participantes.
+- Prioridad y estimación.
 - Sprint y estado.
-- Dependencias o bloqueos.
-- Evidencias.
+- Dependencias e impedimentos.
+- Criterios de aceptación.
+- Evidencias de ejecución.
 
-## 📌 Reglas del tablero
+## Reglas de actualización
 
-1. Toda tarjeta debe tener responsable y descripción.
-2. El estado debe actualizarse cuando cambie la situación del trabajo.
-3. Los bloqueos se registran y comunican al Scrum Master.
-4. Ninguna tarjeta pasa directamente de `To Do` a `Done`.
-5. Un elemento solo pasa a `Done` después de su revisión.
-6. Los elementos incompletos se devuelven al Product Backlog o se replanifican.
-7. Las capturas, archivos y comentarios se agregan a la tarjeta correspondiente.
+1. Toda actividad debe tener un responsable.
+2. El estado debe reflejar la situación real del trabajo.
+3. Las observaciones deben registrarse antes de mover una tarea a `Done`.
+4. Las evidencias deben relacionarse con la historia o unidad correspondiente.
+5. Los cambios de alcance deben ser revisados por el Product Owner.
 
-## 📈 Seguimiento
+## Seguimiento documental
 
-Durante las reuniones se revisan:
-
-- Actividades terminadas.
-- Trabajo en progreso.
-- Elementos en revisión.
-- Pendientes y fechas próximas.
-- Riesgos e impedimentos.
-- Distribución de carga del equipo.
-- Evidencias pendientes.
-
+El estado operativo se administra en Jira. Los documentos académicos conservan el detalle estable de requisitos, historias, criterios y resultados, evitando duplicar información que cambia diariamente.
